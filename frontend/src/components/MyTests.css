@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background-color: #4caf50;
+  color: white;
+  display: flex;
+  justify-content: space-between; /* Title left, logout right */
+  align-items: center;
+  padding: 15px 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+  font-size: 24px;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #e21717;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background-color: #b01515;
+}
+
+/* Tests Container */
+.tests-container {
+  width: 100%;
+  margin-top: 90px; /* Offset for fixed navbar */
+  padding: 20px 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Test Card */
+.test-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Test Name */
+.test-name {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Take Test Button */
+.take-test-btn {
+  padding: 10px 16px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.take-test-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Messages */
+.loading-msg,
+.no-tests-msg {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .navbar h2 {
+    font-size: 20px;
+  }
+
+  .logout-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .tests-container {
+    padding: 20px 20px;
+  }
+
+  .test-card {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .logout-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .tests-container {
+    padding: 15px 10px;
+  }
+
+  .test-card {
+    flex: 1 1 100%;
+  }
+}
